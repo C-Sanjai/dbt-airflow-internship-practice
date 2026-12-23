@@ -1,0 +1,27 @@
+
+version: 2
+
+models:
+  - name: stg_employees
+    description: "Staging model for employee information."
+    columns:
+      - name: employee_id
+        description: "Unique employee identifier."
+        data_tests:
+          - not_null
+          - unique
+
+      - name: employee_name
+        description: "Employee full name."
+        data_tests:
+          - not_null
+
+      - name: department
+        description: "Employee department."
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['Engineering', 'HR', 'Finance', 'Marketing']
+      - name: salary
+        description: "Employee salary."

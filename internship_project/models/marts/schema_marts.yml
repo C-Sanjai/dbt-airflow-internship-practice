@@ -1,0 +1,31 @@
+
+version: 2
+
+models:
+  - name: fct_employee_salary
+    description: "Employee salary mart containing salary categories."
+
+    columns:
+      - name: employee_id
+        description: "Unique employee identifier."
+        data_tests:
+          - not_null
+          - unique
+
+      - name: employee_name
+        description: "Employee name."
+        data_tests:
+          - not_null
+
+      - name: salary
+        description: "Employee salary."
+        data_tests:
+          - not_null
+
+      - name: salary_category
+        description: "Salary classification."
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['High', 'Standard']
