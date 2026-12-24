@@ -1,4 +1,0 @@
-unit,reporting_month,data_item,target,actual,status
-Unit A,2026-12,revenue,100000,105000,hit
-Unit A,2026-12,orders,500,450,miss
-Unit B,2026-12,revenue,150000,140000,miss
