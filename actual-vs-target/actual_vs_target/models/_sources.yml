@@ -1,0 +1,9 @@
+
+version: 2
+
+sources:
+  - name: mea
+    database: dev
+    schema: main
+    tables:
+      - name: agreements
